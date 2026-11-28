@@ -23,14 +23,10 @@ jobs:
             curl -Os https://uploader.codecov.io/latest/linux/codecov
             chmod +x codecov
             ./codecov
-      - run:
-          name: Tag and Release New Version
-          command: |
-            if [ "$CIRCLE_BRANCH" = "master" ]; then
-              npx semantic-release
-            else
-              echo "Skipping semantic-release on non-master branch"
-            fi
+      # Semantic-release step commented out until proper configuration is added
+      # - run:
+      #     name: Tag and Release New Version
+      #     command: npx semantic-release
 
   build_docker:
     docker:
