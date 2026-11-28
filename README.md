@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://www.anypayx.com"><img src="https://img.shields.io/badge/Anypay-Bitcoin%20%26%20Stablecoin%20Payments-00AB55?style=for-the-badge&labelColor=161C24" alt="Anypay" /></a>
-  <a href="https://www.npmjs.com/package/@anypay/walletbot"><img src="https://img.shields.io/npm/v/@anypay/walletbot?style=for-the-badge&logo=npm&labelColor=161C24" alt="npm version" /></a>
-  <a href="https://heroku.com/deploy?template=https://github.com/anypay/walletbot-heroku"><img src="https://img.shields.io/badge/Deploy%20to-Heroku-430098?style=for-the-badge&logo=heroku&labelColor=161C24" alt="Deploy to Heroku" /></a>
+  <a href="https://www.anypayx.com"><img src="https://img.shields.io/badge/Anypay-Bitcoin%20%26%20Stablecoin%20Payments-0077C0?style=for-the-badge&labelColor=161616" alt="Anypay" /></a>
+  <a href="https://www.npmjs.com/package/@anypay/walletbot"><img src="https://img.shields.io/npm/v/@anypay/walletbot?style=for-the-badge&logo=npm&labelColor=161616" alt="npm version" /></a>
+  <a href="https://heroku.com/deploy?template=https://github.com/anypay/walletbot-heroku"><img src="https://img.shields.io/badge/Deploy%20to-Heroku-430098?style=for-the-badge&logo=heroku&labelColor=161616" alt="Deploy to Heroku" /></a>
 </p>
 
 <p align="center">
@@ -171,6 +171,6 @@ This template is production-ready for simple deployments, but the following enha
 ---
 
 <p align="center">
-  <a href="https://www.anypayx.com"><img src="https://raw.githubusercontent.com/anypay/anypayx.com/master/public/logo/logo_single.svg" alt="Anypay" width="56" /></a><br/>
+  <a href="https://www.anypayx.com"><img src="docs/assets/logo.svg" alt="Anypay" width="56" /></a><br/>
   <sub>Bitcoin &amp; Stablecoin Payments For Business · <a href="https://www.anypayx.com">anypayx.com</a> · <a href="https://x.com/xanypay">@xanypay</a></sub>
 </p>
