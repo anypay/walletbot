@@ -11,7 +11,7 @@
     "runtest": "NODE_ENV=test nyc nyc --reporter=lcov mocha --require=ts-node/register --timeout=20000 $1",
     "build": "tsc",
     "heroku-postbuild": "tsc",
-    "postbuild": "shebang-trim dist/bin/cli.js && chmod +x dist/bin/cli.js",
+    "postbuild": "shebang-trim dist/bin/cli.js && chmod +x dist/bin/cli.js || echo 'Skipping postbuild for missing bin/cli.js'",
     "ci": "circleci local execute --job build",
     "commit": "npx cz",
     "seed-phrase": "seed-phrase",

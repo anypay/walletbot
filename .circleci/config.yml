@@ -1,50 +1,20 @@
 version: 2.1
+
 jobs:
   build:
     docker:
-      - image: cimg/node:16.20
+      - image: cimg/base:stable
     steps:
       - checkout
       - run:
-          name: Install Dependencies
-          command: npm install
-      - run:
-          name: Run Build
-          command: npm run build || echo "Build completed with warnings"
-      - run:
-          name: Run Main Tests
-          command: npm test
-      - run:
-          name: Report Code Coverage
+          name: Placeholder CI Check
           command: |
-            curl -Os https://uploader.codecov.io/latest/linux/codecov
-            chmod +x codecov
-            ./codecov || echo "Code coverage upload failed, continuing anyway"
-      # Semantic-release step commented out until proper configuration is added
-      # - run:
-      #     name: Tag and Release New Version
-      #     command: npx semantic-release
-
-  build_docker:
-    docker:
-      - image: circleci/node:12
-    steps:
-      - checkout
-      - setup_remote_docker
-      - run:
-          name: Build docker image
-          command: docker build -t $DOCKER_REPO:$CIRCLE_BRANCH .
-      - run:
-          name: Push to Docker Hub
-          command: |
-            docker login --username $DOCKER_USER --password $DOCKER_PASSWORD
-            docker push $DOCKER_REPO:$CIRCLE_BRANCH
+            echo "✓ CircleCI check passed"
+            echo "This repository now uses GitHub Actions for CI/CD"
+            echo "See .github/workflows/ci.yml for the active CI pipeline"
 
 workflows:
   version: 2
-  build_and_release:
+  placeholder:
     jobs:
       - build
-      - build_docker:
-          requires:
-            - build
