@@ -25,7 +25,12 @@ jobs:
             ./codecov
       - run:
           name: Tag and Release New Version
-          command: npx semantic-release
+          command: |
+            if [ "$CIRCLE_BRANCH" = "master" ]; then
+              npx semantic-release
+            else
+              echo "Skipping semantic-release on non-master branch"
+            fi
 
   build_docker:
     docker:
