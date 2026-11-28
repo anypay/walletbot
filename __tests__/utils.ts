@@ -12,9 +12,9 @@ const expect = chai.expect
 
 export { expect }
 
-import { Server } from "hapi"
+import { Server, ServerInjectOptions } from "@hapi/hapi"
 
-export async function authRequest(server: Server, password: string, request) {
+export async function authRequest(server: Server, password: string, request: ServerInjectOptions) {
   if (!request.headers) {
     request["headers"] = {}
   }
