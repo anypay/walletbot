@@ -3,11 +3,11 @@
 </p>
 
 <p align="center">
-  <a href="https://www.anypayx.com"><img src="https://img.shields.io/badge/Anypay-Bitcoin%20%26%20Stablecoin%20Payments-00AB55?style=for-the-badge&labelColor=161C24" alt="Anypay" /></a>
-  <a href="https://www.npmjs.com/package/@anypay/walletbot"><img src="https://img.shields.io/npm/v/@anypay/walletbot?style=for-the-badge&logo=npm&labelColor=161C24" alt="npm version" /></a>
-  <a href="https://www.npmjs.com/package/@anypay/walletbot"><img src="https://img.shields.io/npm/dy/@anypay/walletbot?style=for-the-badge&labelColor=161C24" alt="npm downloads" /></a>
-  <a href="https://hub.docker.com/r/anypay/walletbot"><img src="https://img.shields.io/docker/pulls/anypay/walletbot?style=for-the-badge&logo=docker&labelColor=161C24" alt="Docker pulls" /></a>
-  <a href="https://github.com/anypay/walletbot/releases"><img src="https://img.shields.io/github/v/release/anypay/walletbot?style=for-the-badge&labelColor=161C24" alt="GitHub release" /></a>
+  <a href="https://www.anypayx.com"><img src="https://img.shields.io/badge/Anypay-Bitcoin%20%26%20Stablecoin%20Payments-0077C0?style=for-the-badge&labelColor=161616" alt="Anypay" /></a>
+  <a href="https://www.npmjs.com/package/@anypay/walletbot"><img src="https://img.shields.io/npm/v/@anypay/walletbot?style=for-the-badge&logo=npm&labelColor=161616" alt="npm version" /></a>
+  <a href="https://www.npmjs.com/package/@anypay/walletbot"><img src="https://img.shields.io/npm/dy/@anypay/walletbot?style=for-the-badge&labelColor=161616" alt="npm downloads" /></a>
+  <a href="https://hub.docker.com/r/anypay/walletbot"><img src="https://img.shields.io/docker/pulls/anypay/walletbot?style=for-the-badge&logo=docker&labelColor=161616" alt="Docker pulls" /></a>
+  <a href="https://github.com/anypay/walletbot/releases"><img src="https://img.shields.io/github/v/release/anypay/walletbot?style=for-the-badge&labelColor=161616" alt="GitHub release" /></a>
 </p>
 
 <p align="center">
@@ -251,6 +251,6 @@ WalletBot is a mature production service with active users. Here are high-levera
 ---
 
 <p align="center">
-  <a href="https://www.anypayx.com"><img src="https://raw.githubusercontent.com/anypay/anypayx.com/master/public/logo/logo_single.svg" alt="Anypay" width="56" /></a><br/>
+  <a href="https://www.anypayx.com"><img src="docs/assets/logo.svg" alt="Anypay" width="56" /></a><br/>
   <sub>Bitcoin & Stablecoin Payments For Business · <a href="https://www.anypayx.com">anypayx.com</a> · <a href="https://x.com/xanypay">@xanypay</a></sub>
 </p>
