@@ -207,7 +207,7 @@ WalletBot is designed to run as a long-lived daemon process. Use a process manag
 
 - **systemd** (Linux) — create a service unit
 - **Docker Compose** / **Kubernetes** — persistent container
-- **Heroku** — one-click deploy: [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/anypay/walletbot)
+- **Heroku** — one-click deploy: see [deploy/heroku/](deploy/heroku/) for the Heroku deployment template
 
 **Important:** Ensure your seed phrase is injected via secure environment variable mechanism (Kubernetes Secrets, Docker Secrets, Heroku Config Vars). Never hardcode it in Dockerfiles or public repos.
 
